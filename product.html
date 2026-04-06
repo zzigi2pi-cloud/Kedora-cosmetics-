@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product-Kedora Cosmetics</title>
+  <style>
+    .navbar {
+  background-color: orange;
+  padding: 10px;
+  text-align: center;
+  border-radius: 8px;}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+  font-weight: bold;}
+
+.navbar a:hover {
+  text-decoration: underline;}
+  
+  .container {
+  background-color: white;
+  width: 80%;
+  margin: auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px grey;
+    max-width: 90%;
+  }
+  
+  /* New:product layout*/
+  .product-container{display:flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+  }
+  
+.card {width:200px;
+padding: 15px;
+border:1px solid #eee;
+text-align: center;
+border-radius: 10px;
+box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  background-color: white;
+  transition: 0.3s;
+}
+.card:hover{transform:translateY(-10px);
+  box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+.card:hover h3{color:#8b4513}
+
+
+.card img{width:100%;
+  border-radius: 10px;
+  height: 200px;
+  border-radius: 10px;
+  object-fit: cover;
+  transition: 0.3s;
+}
+  .card:hover img{transform: scale(1.05);}
+  
+  button {
+  background-color: #8b4513;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;}
+
+button:hover{
+  background-color: black;
+  transform: scale(1.05);}
+  
+  @media screen and (max-width:600px){.product-container{flex-direction: column;
+    align-items: center; }
+   .card{width: 90%;/*cards take most of the screen*/
+     margin-bottom: 20px;}
+     h1{font-size: 1.5rem;
+       text-align: center; }
+       p,li{font-size: 1rem;}
+       .navbar a{display:block;
+         margin: 5px 0; }
+         footer.social-link a{display: block;
+           margine:5px 0; }
+   } 
+
+ footer {
+  background-color: #8b4513;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 40px;
+  border-radius: 10px 10px 0 0;
+}
+
+footer p {
+  margin: 0 0 10px 0;
+  font-weight: bold;
+}
+
+footer .social-links a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+footer .social-links a:hover {
+  color: #ffd700; /* golden hover */
+  text-decoration: underline;
+}
+ 
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    
+  
+  <div class="navbar">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="products.html">Products</a>
+  <a href="contact.html">Contact</a>
+</div>
+  <h1>Our product</h1>
+  <p>At Kedora Cosmetics, we offer a range of natural, effective products for skin, hair, and makeup. From nourishing skincare serums to vibrant lip colors, our collections include:</p>
+  <ul>
+    <li>Skincare Essentials: moisturizers, toners, masks</li>
+    <li>Makeup Must-Haves: foundations, lipsticks, eyeshadows</li>
+    <li>Haircare Heroes: shampoos, conditioners, treatments</li>
+  </ul>
+
+<p>Each product is crafted with care, using natural ingredients and no harsh chemicals.</p>
+<a href="index.html">back to home</a>
+
+  </div>
+  
+ <div class="product-container">
+   <div class="card">
+     <h3>Kedora Glow cream</h3>
+     <img src="images/glowcream.jpeg">
+     <p>₦4,500</p>
+   <button>Buy now</button>
+   
+ </div> 
+<div class="card">
+<h3>Kedora hotchoco set</h3>
+<img src="images/hotchoco.jpeg">
+<p>₦2,000</p>
+<button>Buy now</button>
+</div> 
+ <div class="card">
+   <h3>5D Oshaprara soap</h3>
+   <img src="images/soap.jpeg">
+   <p>&#8358;10,000</p>
+   <button>buy now</button>
+    </div>
+    <div class="card">
+      <h3>Kedora sunscreen SPF50</h3>
+      <img src="images/sunscreen.jpeg">
+      <p>&#8358;15,000</p>
+      <button>buy now</button>
+       </div>
+ 
+         <footer>
+  <div class="footer-container">
+    <p>&copy; 2026 Kedora Cosmetics. All rights reserved.</p>
+    <div class="social-links">
+      <a href="https://www.facebook.com" target="_blank">Facebook</a>
+      <a href="https://www.instagram.com" target="_blank">Instagram</a>
+      <a href="https://www.twitter.com" target="_blank">Twitter</a>
+    </div>
+  </div>
+</footer>
+         
+       
+       
+    
+   
+   
+   </div>
+  
+  
+</body>
+
+</html>
